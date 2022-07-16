@@ -1,4 +1,3 @@
-# Memory usage
 > **Arduino UNO rev3** has 2048 byte of SRAM available  
 
 The compiled code including constant variables (start-/end-time) use 210 byte.  
