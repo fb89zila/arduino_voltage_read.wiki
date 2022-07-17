@@ -1,4 +1,4 @@
-> **Arduino UNO rev3 (ATmega328P microcontroller)** has 2048 byte of SRAM available  
+> *ATmega328P** has 2048 byte of SRAM available  
 
 The compiled code including constant variables (start-/end-time) use 210 byte.  
 Each sample is a short integer meaning they use 2 byte each.  
