@@ -4,5 +4,5 @@ The compiled code including constant variables (start-/end-time) use 210 byte.
 Each sample is a short integer meaning they use 2 byte each.  
 
 This makes the theoretical limit:  
-<img src="https://latex.codecogs.com/png.image?\dpi{150}&space;\bg_black&space;\inline&space;\dfrac{2048\text{&space;byte}-212\text{&space;byte}}{2\frac{\text{byte}}{\text{sample}}}=919\text{&space;samples}" alt="(2048 byte - 210 byte) / (2 byte/sample) = 919 samples" />
+<img src="https://latex.codecogs.com/png.image?\dpi{150}&space;\bg_black&space;\inline&space;\dfrac{2048\text{&space;byte}-210\text{&space;byte}}{2\frac{\text{byte}}{\text{sample}}}=919\text{&space;samples}" alt="(2048 byte - 210 byte) / (2 byte/sample) = 919 samples" />
 
